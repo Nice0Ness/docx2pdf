@@ -1,0 +1,16 @@
+{
+  "converted": 1,
+  "failed": 0,
+  "files": [
+    {
+      "source": "/data/home/money-maker/workspace/docx2pdf/deliverables/sample_report.docx",
+      "output": "/data/home/money-maker/workspace/docx2pdf/deliverables/sample_report.pdf",
+      "ok": true,
+      "reason": "ok",
+      "bytes": 27861,
+      "page_count": 1,
+      "seconds": 0.36,
+      "soffice_rc": 0
+    }
+  ]
+}
